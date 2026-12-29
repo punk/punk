@@ -1,0 +1,12 @@
+.{
+    .name = .punk,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{
+        "src",
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+    },
+    .fingerprint = 0x395f2bc28fec6091,
+}
