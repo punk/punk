@@ -94,8 +94,8 @@ None yet.
 | [punk-nerd](https://github.com/punk/punk-nerd)   | Formal verification and automated proof-checking of punk using Lean. |
 | [punk-slop](https://github.com/punk/punk-slop)   | Rust-based slop rewrite of the punk project.                         |
 | [punk-skid](https://github.com/punk/punk-skid)   | Pentesting harness and sandbox for security agents.                  |
-| [punk-stan](https://github.com/punk/punk-stan)   | Consumer compability and integration testing for punk.               |
-| [punk-anti](https://github.com/punk/punk-anti)   | Harness for abliterated adversarial testing of punk.                |
+| [punk-stan](https://github.com/punk/punk-stan)   | Consumer compatibility and integration testing for punk.             |
+| [punk-anti](https://github.com/punk/punk-anti)   | Harness for abliterated adversarial testing of punk.                 |
 | [punk-skool](https://github.com/punk/punk-skool) | Training a world model of punk using tinygrad.                       |
 
 ## License
