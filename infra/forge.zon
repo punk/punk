@@ -1,0 +1,7 @@
+.{
+    .github = .{
+        .name = "punk",
+        .repository = "punk",
+    },
+    .radicle = null, // Planned
+}
