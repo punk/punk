@@ -1,0 +1,27 @@
+.{
+    .schema = 1,
+    .name = .punk,
+    .license = "AGPL-3.0-or-later",
+    .ai_allowed = false,
+    .zig = .{
+        .version = "0.17.1",
+        // hash goes here
+    },
+    .remotes = .{
+        .{ .kind = .git, .url = "https://github.com/punk/punk", .role = .canonical },
+        // .{ .kind = .radicle, .url = "rad:", .role = .mirror },
+    },
+    .parts = .{
+        .{ .path = "baseline", .kind = .internal },
+        .{ .path = "infra", .kind = .internal },
+    },
+    .external = .{
+        .{
+            .name = "punk-slop",
+            .url = "https://github.com/punk/punk-slop",
+            .kind = .rewrite,
+            .license = "AGPL-3.0-or-later",
+            .ai_allowed = true,
+        },
+    },
+}
